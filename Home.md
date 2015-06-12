@@ -11,3 +11,9 @@ MS 2:  17.07.    Building Graphs from Data
 MS 3:  31.07.    Connect with a CITE data base
 
 MS 4:  21.08.    Handling different data types
+
+
+
+Probably used software and standards:
+CITE (of course)
+vis.js
