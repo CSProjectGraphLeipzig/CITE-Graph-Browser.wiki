@@ -16,4 +16,3 @@ MS 4:  21.08.    Handling different data types
 
 Probably used software and standards:
 CITE (of course)
-vis.js
